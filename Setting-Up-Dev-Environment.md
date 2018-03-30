@@ -9,8 +9,8 @@ In VS Code you can open up the terminal at the bottom of the screen.
 
 Type `npm install` and let it finish. Now you can place breakpoints in your code by clicking on the left corner of the code screen.
 
-![Show Breakpoints](https://imgur.com/sLpkuEQ)
+![Show Breakpoints](https://i.imgur.com/sLpkuEQ.png)
 
 Rather than using the terminal to launch it, you can use `F5` or click Debug -> Start Debugging in order to get it to pause execution when the breakpoints are hit.
 
-![Showing Debugging](https://imgur.com/BTH0jsB)
+![Showing Debugging](https://i.imgur.com/BTH0jsB.png)
