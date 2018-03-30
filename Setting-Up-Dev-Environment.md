@@ -2,6 +2,7 @@
 1. [Node JS](https://nodejs.org/en/download/)
 2. [VS Code](https://code.visualstudio.com/download)
 3. [MySQL Server](https://dev.mysql.com/downloads/installer/)
+4. [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?hl=en) -- Use to simulate http requests and see responses.
 
 ### Setup
 
